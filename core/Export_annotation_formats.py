@@ -502,6 +502,7 @@ class Export_annotation_formats:
         summary_lines = [f"Exported {export_report['annotations']} annotations in {export_report['frames']} frames, "
                          f"{export_report['labels']} labels."]
 
+
         if export_report["shapes_as_box"]:
             summary_lines.append(f"{export_report['shapes_as_box']} shape(s) (oval, polygon or rotated) "
                                  f"were saved as boxes.")

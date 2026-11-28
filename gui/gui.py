@@ -9,7 +9,6 @@ from buttons.Button_ctrl_z import Button_ctrl_z
 from buttons.Button_ctrl_d import Button_ctrl_d
 from buttons.Button_logic_2 import ButtonLogic
 from buttons.Button_logic_3 import Button3
-from buttons.Button_yolo import Button_yolo
 from buttons.Button_frame_slider import Button_frame_slider
 from buttons.Slider_ruler import Slider_ruler
 from core.Drag_drop_files import Drag_drop_files
@@ -218,9 +217,6 @@ class Main_Gui(QMainWindow):
             #draw  magic wand
             if i == 9:
                 self.button_magic_wand = Button_wand(self, left_buttons)
-            # auto annotation with YOLO
-            if i == 10:
-                self.button_yolo = Button_yolo(self, left_buttons)
 
 
             # style of button

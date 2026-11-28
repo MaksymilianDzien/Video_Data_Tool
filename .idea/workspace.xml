@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="12f0e611-8a1b-47e2-a20e-fde61fb6eb47" name="Changes" comment="add extra menu">
-      <change afterPath="$PROJECT_DIR$/buttons/Button_yolo.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/Export_annotation_formats.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/core/Extra_menus.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/Extra_menus.py" afterDir="false" />
+    <list default="true" id="12f0e611-8a1b-47e2-a20e-fde61fb6eb47" name="Changes" comment="add export">
+      <change beforePath="$PROJECT_DIR$/buttons/Button_yolo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/Export_annotation_formats.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/Export_annotation_formats.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/gui/gui.py" beforeDir="false" afterPath="$PROJECT_DIR$/gui/gui.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gui/left_panel_icons/start.png" beforeDir="false" afterPath="$PROJECT_DIR$/gui/left_panel_icons/start.png" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,22 +46,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.gui.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;#1 on master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/JA/PycharmProjects/Dane_wizyjne_projekt/draw_annotations/annotaion_option_icons&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.gui.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "#1 on master",
+    "last_opened_file_path": "C:/Users/JA/PycharmProjects/Dane_wizyjne_projekt/gui/left_panel_icons"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\JA\PycharmProjects\Dane_wizyjne_projekt\draw_annotations\annotaion_option_icons" />
       <recent name="C:\Users\JA\PycharmProjects\Dane_wizyjne_projekt\gui\left_panel_icons" />
+      <recent name="C:\Users\JA\PycharmProjects\Dane_wizyjne_projekt\draw_annotations\annotaion_option_icons" />
       <recent name="C:\Users\JA\PycharmProjects\Dane_wizyjne_projekt\gui\ctrl_icons" />
       <recent name="C:\Users\JA\PycharmProjects\Dane_wizyjne_projekt\buttons\ctrl_icons" />
       <recent name="C:\Users\JA\PycharmProjects\Dane_wizyjne_projekt\gui\annotaion_option_icons" />
@@ -115,14 +114,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1777657841091</updated>
-    </task>
-    <task id="LOCAL-00073" summary="add contr z button">
-      <option name="closed" value="true" />
-      <created>1789833564780</created>
-      <option name="number" value="00073" />
-      <option name="presentableId" value="LOCAL-00073" />
-      <option name="project" value="LOCAL" />
-      <updated>1789833564780</updated>
     </task>
     <task id="LOCAL-00074" summary="add rectangle edit">
       <option name="closed" value="true" />
@@ -508,7 +499,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795560417450</updated>
     </task>
-    <option name="localTasksCounter" value="122" />
+    <task id="LOCAL-00122" summary="add export">
+      <option name="closed" value="true" />
+      <created>1795899580869</created>
+      <option name="number" value="00122" />
+      <option name="presentableId" value="LOCAL-00122" />
+      <option name="project" value="LOCAL" />
+      <updated>1795899580869</updated>
+    </task>
+    <option name="localTasksCounter" value="123" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -535,7 +534,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="fix save file" />
     <MESSAGE value="add load project" />
     <MESSAGE value="change colors" />
     <MESSAGE value="change right panel style" />
@@ -560,6 +558,7 @@
     <MESSAGE value="add delete" />
     <MESSAGE value="add load CSV" />
     <MESSAGE value="add extra menu" />
-    <option name="LAST_COMMIT_MESSAGE" value="add extra menu" />
+    <MESSAGE value="add export" />
+    <option name="LAST_COMMIT_MESSAGE" value="add export" />
   </component>
 </project>
