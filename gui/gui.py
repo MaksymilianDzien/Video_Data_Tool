@@ -9,6 +9,7 @@ from buttons.Button_ctrl_z import Button_ctrl_z
 from buttons.Button_ctrl_d import Button_ctrl_d
 from buttons.Button_logic_2 import ButtonLogic
 from buttons.Button_logic_3 import Button3
+from buttons.Button_yolo import Button_yolo
 from buttons.Button_frame_slider import Button_frame_slider
 from buttons.Slider_ruler import Slider_ruler
 from core.Drag_drop_files import Drag_drop_files
@@ -119,6 +120,7 @@ class Main_Gui(QMainWindow):
 
         top_button_layout.addStretch()
 
+
         return top_panel
 
     # main_gui_layout
@@ -165,15 +167,24 @@ class Main_Gui(QMainWindow):
             7: os.path.join(left_panel_icon_folder, "oval.png"),
             8: os.path.join(left_panel_icon_folder, "polygon.png"),
             9: os.path.join(left_panel_icon_folder, "magic_wand.png"),
+            10: os.path.join(left_panel_icon_folder, "yolo.png"),
         }
 
         # Create 9 buttons
-        for i in range(1, 10):
+        for i in range(1, 11):
 
             left_buttons = QPushButton()
 
             # size
             left_buttons.setFixedSize(40, 40)
+
+            # icon
+            if os.path.exists(left_panel_icon_paths[i]):
+                left_buttons.setIcon(QIcon(left_panel_icon_paths[i]))
+                left_buttons.setIconSize(QtCore.QSize(24, 24))
+            else:
+                left_buttons.setText("AI")
+
 
             # icon
             left_buttons.setIcon(QIcon(left_panel_icon_paths[i]))
@@ -207,6 +218,10 @@ class Main_Gui(QMainWindow):
             #draw  magic wand
             if i == 9:
                 self.button_magic_wand = Button_wand(self, left_buttons)
+            # auto annotation with YOLO
+            if i == 10:
+                self.button_yolo = Button_yolo(self, left_buttons)
+
 
             # style of button
             left_buttons.setStyleSheet("""

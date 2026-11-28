@@ -3,6 +3,7 @@ from PyQt5.QtWidgets import (
     QAction, QDialog, QVBoxLayout, QTableWidget, QTableWidgetItem,
     QHeaderView, QAbstractItemView, QPushButton, QMessageBox)
 from core.Load_labels_csv import Load_labels_csv
+from core.Export_annotation_formats import Export_annotation_formats
 
 
 class Extra_menus:
@@ -113,6 +114,11 @@ class Extra_menus:
                 ("YOLO 1.1 / Ultralytics (folder or .zip)", lambda: main_window.import_annotations_from_format("yolo")),
                 ("PASCAL VOC 1.1 (folder or .zip)", lambda: main_window.import_annotations_from_format("voc")),
             ]),
+            ("Export annotations", [
+                ("COCO 1.0 (.json)", lambda: Export_annotation_formats(main_window.image).export_with_dialog(main_window, "coco")),
+                ("YOLO 1.1 / Ultralytics (folder or .zip)", lambda: Export_annotation_formats(main_window.image).export_with_dialog(main_window, "yolo")),
+                ("PASCAL VOC 1.1 (folder or .zip)", lambda: Export_annotation_formats(main_window.image).export_with_dialog(main_window, "voc")),
+            ]),
             ("Load labels from CSV...", lambda: Load_labels_csv(main_window.image).load_labels_from_csv()),
             None,
             ("Exit", lambda: main_window.close()),
@@ -209,7 +215,11 @@ class Extra_menus:
     #help options
     def help_options(self):
 
+        main_window = self.extra_main_window
+
         return [
+            ("User guide", lambda: main_window.help_page.open_help_page()),
+            None,
             ("Shortcuts", self.shortcuts_table),
             ("About", self.about_dialog),
         ]
