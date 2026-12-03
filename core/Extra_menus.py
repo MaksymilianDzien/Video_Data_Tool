@@ -382,6 +382,10 @@ def get_shortcuts_list():
         ("Ctrl + C", "Copy selected annotation ", "Image"),
         ("Ctrl + V", "Paste copied annotation ", "Image"),
 
+        #polygon add
+        ("Right click on polygon edge", "Add a new point to the selected polygon", "Image"),
+        ("Ctrl + Left click on point", "Delete a point of the selected polygon (min. 3 points)", "Image"),
+
         #Magic wand
         ("Enter", "Finish magic wand polygon", "Magic wand"),
         ("Esc", "Cancel magic wand selection", "Magic wand"),
