@@ -379,6 +379,7 @@ def get_shortcuts_list():
         ("Ctrl ", "Normal mouse mode ", "Image"),
 
 
+
         #copy / paste annotations
         ("Ctrl + C", "Copy selected annotation ", "Image"),
         ("Ctrl + V", "Paste copied annotation ", "Image"),
